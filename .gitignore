@@ -1,0 +1,46 @@
+
+# Android Studio
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firebase Credentials
+google-services.json
+*firebase-adminsdk*.json
+safetymapper-admin.json
+serviceAccountKey.json
+FirebaseCredentials/
+firebase-admin-tools/
+.env
+.env.*
+*.pem
+*.key
+
+# Node.js
+node_modules/
+
+# APK and Signing Keys
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Backup Files
+*backup*/
+*.bak
+*.zip
+*.rar
+
+# Automation Scripts
+*.ps1
+
+# Operating System
+.DS_Store
+Thumbs.db
