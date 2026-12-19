@@ -1,155 +1,25 @@
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient"
-    android:fitsSystemWindows="true"
-    android:orientation="vertical"
-    android:padding="20dp">
-
-    <TextView
-        android:id="@+id/btnBack"
-        android:layout_width="wrap_content"
-        android:layout_height="48dp"
-        android:gravity="center_vertical"
-        android:text="← Back"
-        android:textColor="#6EE7B7"
-        android:textSize="16sp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="My Reports"
-        android:textColor="#FFFFFF"
-        android:textSize="30sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="8dp"
-        android:text="Manage your submitted safety reports."
-        android:textColor="#A7C4B8"
-        android:textSize="14sp" />
-
-    <!-- Total Reports -->
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:background="@drawable/bg_glass"
-        android:orientation="vertical"
-        android:padding="20dp">
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Total Reports"
-            android:textColor="#A7C4B8"
-            android:textSize="14sp" />
-
-        <TextView
-            android:id="@+id/txtTotalReports"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="0"
-            android:textColor="#6EE7B7"
-            android:textSize="36sp"
-            android:textStyle="bold" />
-
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_gradient" android:fitsSystemWindows="true" android:orientation="vertical" android:padding="20dp">
+  <TextView android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="← Back" android:textColor="#A7F3D0" android:textSize="16sp" android:fontFamily="sans-serif" />
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="My Reports" android:textColor="#F8FAFC" android:textSize="32sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Manage your submitted safety reports." android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+  <!-- Total Reports -->
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:background="@drawable/bg_glass" android:orientation="vertical" android:padding="20dp" android:elevation="2dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Reports" android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+    <TextView android:id="@+id/txtTotalReports" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="0" android:textColor="#A7F3D0" android:textSize="36sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+  </LinearLayout>
+  <!-- Status Filter -->
+  <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:scrollbars="none">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnFilterAll" android:layout_width="wrap_content" android:layout_height="44dp" android:background="@drawable/bg_button" android:backgroundTint="@null" android:text="All" android:textAllCaps="false" android:textColor="#08271D" android:fontFamily="sans-serif-medium" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnFilterNew" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/bg_glass" android:backgroundTint="@null" android:text="New" android:textAllCaps="false" android:textColor="#F8FAFC" android:fontFamily="sans-serif-medium" android:elevation="2dp" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnFilterVerified" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/bg_glass" android:backgroundTint="@null" android:text="Verified" android:textAllCaps="false" android:textColor="#F8FAFC" android:fontFamily="sans-serif-medium" android:elevation="2dp" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnFilterResolved" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/bg_glass" android:backgroundTint="@null" android:text="Resolved" android:textAllCaps="false" android:textColor="#F8FAFC" android:fontFamily="sans-serif-medium" android:elevation="2dp" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
     </LinearLayout>
-
-    <!-- Status Filter -->
-
-    <HorizontalScrollView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
-        android:scrollbars="none">
-
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal">
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnFilterAll"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:background="@drawable/bg_button"
-                android:backgroundTint="@null"
-                android:text="All"
-                android:textAllCaps="false"
-                android:textColor="#08271D" />
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnFilterNew"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="8dp"
-                android:background="@drawable/bg_glass"
-                android:backgroundTint="@null"
-                android:text="New"
-                android:textAllCaps="false"
-                android:textColor="#FFFFFF" />
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnFilterVerified"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="8dp"
-                android:background="@drawable/bg_glass"
-                android:backgroundTint="@null"
-                android:text="Verified"
-                android:textAllCaps="false"
-                android:textColor="#FFFFFF" />
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnFilterResolved"
-                android:layout_width="wrap_content"
-                android:layout_height="44dp"
-                android:layout_marginStart="8dp"
-                android:background="@drawable/bg_glass"
-                android:backgroundTint="@null"
-                android:text="Resolved"
-                android:textAllCaps="false"
-                android:textColor="#FFFFFF" />
-
-        </LinearLayout>
-
-    </HorizontalScrollView>
-
-    <!-- Empty Message -->
-
-    <TextView
-        android:id="@+id/txtEmptyReports"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:gravity="center"
-        android:padding="24dp"
-        android:text="No reports found."
-        android:textColor="#A7C4B8"
-        android:textSize="16sp"
-        android:visibility="gone" />
-
-    <!-- Report List -->
-
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_marginTop="16dp"
-        android:layout_weight="1"
-        android:scrollbars="none">
-
-        <LinearLayout
-            android:id="@+id/reportContainer"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical" />
-
-    </ScrollView>
-
+  </HorizontalScrollView>
+  <!-- Empty Message -->
+  <TextView android:id="@+id/txtEmptyReports" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:gravity="center" android:padding="24dp" android:text="No reports found." android:textColor="#B5C9C2" android:textSize="16sp" android:visibility="gone" android:fontFamily="sans-serif" />
+  <!-- Report List -->
+  <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="16dp" android:layout_weight="1" android:scrollbars="none">
+    <LinearLayout android:id="@+id/reportContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+  </ScrollView>
 </LinearLayout>

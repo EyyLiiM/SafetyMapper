@@ -1,9 +1,15 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.SafetyMapper" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
-    </style>
-
-    <style name="Theme.SafetyMapper" parent="Base.Theme.SafetyMapper" />
+  <!-- Base application theme. -->
+  <style name="Base.Theme.SafetyMapper" parent="Theme.Material3.DayNight.NoActionBar">
+    <!-- Customize your light theme here. -->
+    <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+  </style>
+  <style name="Theme.SafetyMapper" parent="Base.Theme.SafetyMapper">
+    <item name="android:statusBarColor">#070D0B</item>
+    <item name="android:windowLightNavigationBar">false</item>
+    <item name="android:navigationBarColor">#070D0B</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:windowAnimationStyle">@style/SafetyMapperWindowAnimation</item>
+  </style>
 </resources>

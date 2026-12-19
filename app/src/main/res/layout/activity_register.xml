@@ -1,214 +1,31 @@
-<ScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient"
-    android:fitsSystemWindows="true"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="24dp">
-
-        <!-- Back Button -->
-
-        <TextView
-            android:id="@+id/btnBack"
-            android:layout_width="wrap_content"
-            android:layout_height="48dp"
-            android:gravity="center_vertical"
-            android:text="← Back to Login"
-            android:textColor="#6EE7B7"
-            android:textSize="15sp" />
-
-        <!-- Header -->
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="center"
-            android:text="SafetyMapper"
-            android:textColor="#6EE7B7"
-            android:textSize="18sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:gravity="center"
-            android:text="Create Account"
-            android:textColor="#FFFFFF"
-            android:textSize="32sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:gravity="center"
-            android:text="Join the SafetyMapper community."
-            android:textColor="#A7C4B8"
-            android:textSize="14sp" />
-
-        <!-- Registration Glass Card -->
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="30dp"
-            android:background="@drawable/bg_glass"
-            android:orientation="vertical"
-            android:padding="22dp">
-
-            <!-- Full Name -->
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Full Name"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/etFullName"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_input"
-                android:hint="Enter your name"
-                android:inputType="textPersonName"
-                android:autofillHints="name"
-                android:maxLines="1"
-                android:padding="16dp"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#A7C4B8"
-                android:textSize="14sp" />
-
-            <!-- Email -->
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Email Address"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/etEmail"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_input"
-                android:hint="Enter your email"
-                android:inputType="textEmailAddress"
-                android:autofillHints="emailAddress"
-                android:maxLines="1"
-                android:padding="16dp"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#A7C4B8"
-                android:textSize="14sp" />
-
-            <!-- Password -->
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Password"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/etPassword"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_input"
-                android:hint="Minimum 8 characters"
-                android:inputType="textPassword"
-                android:autofillHints="newPassword"
-                android:maxLines="1"
-                android:padding="16dp"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#A7C4B8"
-                android:textSize="14sp" />
-
-            <!-- Confirm Password -->
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Confirm Password"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <EditText
-                android:id="@+id/etConfirmPassword"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_input"
-                android:hint="Confirm your password"
-                android:inputType="textPassword"
-                android:autofillHints="newPassword"
-                android:maxLines="1"
-                android:padding="16dp"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#A7C4B8"
-                android:textSize="14sp" />
-
-            <!-- Register Button -->
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnRegister"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="26dp"
-                android:background="@drawable/bg_button"
-                android:backgroundTint="@null"
-                android:text="Create Account"
-                android:textAllCaps="false"
-                android:textColor="#08271D"
-                android:textSize="16sp"
-                android:textStyle="bold" />
-
-            <!-- Login Link -->
-
-            <TextView
-                android:id="@+id/txtLogin"
-                android:layout_width="match_parent"
-                android:layout_height="48dp"
-                android:layout_marginTop="12dp"
-                android:gravity="center"
-                android:clickable="true"
-                android:focusable="true"
-                android:text="Already have an account? Login"
-                android:textColor="#6EE7B7"
-                android:textSize="14sp" />
-
-        </LinearLayout>
-
-        <!-- Footer -->
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:gravity="center"
-            android:text="Safer Campus. Safer Community."
-            android:textColor="#A7C4B8"
-            android:textSize="12sp" />
-
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_gradient" android:fitsSystemWindows="true" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:layoutAnimation="@anim/sm_layout_enter">
+    <!-- Back Button -->
+    <TextView android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="← Back to Login" android:textColor="#A7F3D0" android:textSize="15sp" android:fontFamily="sans-serif" />
+    <!-- Header -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:gravity="center" android:text="SafetyMapper" android:textColor="#A7F3D0" android:textSize="18sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="Create Account" android:textColor="#F8FAFC" android:textSize="32sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center" android:text="Join the SafetyMapper community." android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+    <!-- Registration Glass Card -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:background="@drawable/bg_glass" android:orientation="vertical" android:padding="22dp" android:elevation="2dp">
+      <!-- Full Name -->
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Full Name" android:textColor="#F8FAFC" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <EditText android:id="@+id/etFullName" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:hint="Enter your name" android:inputType="textPersonName" android:autofillHints="name" android:maxLines="1" android:padding="16dp" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:drawableStart="@drawable/ic_sm_user" android:drawablePadding="12dp" />
+      <!-- Email -->
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Email Address" android:textColor="#F8FAFC" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:hint="Enter your email" android:inputType="textEmailAddress" android:autofillHints="emailAddress" android:maxLines="1" android:padding="16dp" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:drawableStart="@drawable/ic_sm_email" android:drawablePadding="12dp" />
+      <!-- Password -->
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Password" android:textColor="#F8FAFC" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:hint="Minimum 8 characters" android:inputType="textPassword" android:autofillHints="newPassword" android:maxLines="1" android:padding="16dp" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:drawableStart="@drawable/ic_sm_lock" android:drawablePadding="12dp" />
+      <!-- Confirm Password -->
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Confirm Password" android:textColor="#F8FAFC" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <EditText android:id="@+id/etConfirmPassword" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:hint="Confirm your password" android:inputType="textPassword" android:autofillHints="newPassword" android:maxLines="1" android:padding="16dp" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:drawableStart="@drawable/ic_sm_lock" android:drawablePadding="12dp" />
+      <!-- Register Button -->
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnRegister" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="26dp" android:background="@drawable/bg_button" android:backgroundTint="@null" android:text="Create Account" android:textAllCaps="false" android:textColor="#08271D" android:textSize="16sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+      <!-- Login Link -->
+      <TextView android:id="@+id/txtLogin" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:gravity="center" android:clickable="true" android:focusable="true" android:text="Already have an account? Login" android:textColor="#A7F3D0" android:textSize="14sp" android:fontFamily="sans-serif" />
     </LinearLayout>
-
+    <!-- Footer -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:gravity="center" android:text="Safer Campus. Safer Community." android:textColor="#B5C9C2" android:textSize="12sp" android:fontFamily="sans-serif" />
+  </LinearLayout>
 </ScrollView>

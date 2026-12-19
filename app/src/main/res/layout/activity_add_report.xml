@@ -1,262 +1,40 @@
-<ScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient"
-    android:fitsSystemWindows="true"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="24dp">
-
-        <!-- Back Button -->
-
-        <TextView
-            android:id="@+id/btnBack"
-            android:layout_width="wrap_content"
-            android:layout_height="48dp"
-            android:gravity="center_vertical"
-            android:text="← Back"
-            android:textColor="#6EE7B7"
-            android:textSize="16sp" />
-
-        <!-- Page Title -->
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Add Safety Report"
-            android:textColor="#FFFFFF"
-            android:textSize="30sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Help us keep our community safe."
-            android:textColor="#A7C4B8"
-            android:textSize="14sp" />
-
-        <!-- Report Information -->
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:background="@drawable/bg_glass"
-            android:orientation="vertical"
-            android:padding="20dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Report Information"
-                android:textColor="#6EE7B7"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <!-- Report Name -->
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Report Name"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp" />
-
-            <EditText
-                android:id="@+id/etReportName"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_input"
-                android:hint="e.g. Main Gate Pothole"
-                android:inputType="textCapSentences"
-                android:maxLength="60"
-                android:paddingStart="14dp"
-                android:paddingEnd="14dp"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#8FAFA2"
-                android:textSize="14sp" />
-
-            <!-- Category -->
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Category"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp" />
-
-            <TextView
-                android:id="@+id/btnCategory"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_input"
-                android:gravity="center_vertical"
-                android:paddingStart="14dp"
-                android:paddingEnd="14dp"
-                android:clickable="true"
-                android:focusable="true"
-                android:text="Select category ▼"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp" />
-
-            <!-- Description -->
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:text="Description"
-                android:textColor="#FFFFFF"
-                android:textSize="14sp" />
-
-            <EditText
-                android:id="@+id/etDescription"
-                android:layout_width="match_parent"
-                android:layout_height="120dp"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_input"
-                android:gravity="top|start"
-                android:padding="14dp"
-                android:hint="Describe the safety issue..."
-                android:inputType="textMultiLine|textCapSentences"
-                android:maxLength="160"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#8FAFA2"
-                android:textSize="14sp" />
-
-            <!-- Character Counter -->
-
-            <TextView
-                android:id="@+id/txtCharacterCount"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:gravity="end"
-                android:text="0 / 160"
-                android:textColor="#A7C4B8"
-                android:textSize="12sp" />
-
-        </LinearLayout>
-
-        <!-- Report Location -->
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:background="@drawable/bg_glass"
-            android:orientation="vertical"
-            android:padding="20dp">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Report Location"
-                android:textColor="#6EE7B7"
-                android:textSize="20sp"
-                android:textStyle="bold" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:text="Choose the location of the safety issue."
-                android:textColor="#A7C4B8"
-                android:textSize="13sp" />
-
-            <!-- Selected Coordinates -->
-
-            <TextView
-                android:id="@+id/txtLocation"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:minHeight="110dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_input"
-                android:gravity="center"
-                android:padding="16dp"
-                android:lineSpacingExtra="5dp"
-                android:text="No location selected"
-                android:textColor="#A7C4B8"
-                android:textSize="14sp" />
-
-            <!-- Current GPS Location -->
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnUseLocation"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_button"
-                android:backgroundTint="@null"
-                android:text="Use Current Location"
-                android:textAllCaps="false"
-                android:textColor="#08271D"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <!-- Map Location Picker -->
-
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnMovePin"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_glass"
-                android:backgroundTint="@null"
-                android:text="Select Location on Map"
-                android:textAllCaps="false"
-                android:textColor="#6EE7B7"
-                android:textSize="14sp"
-                android:textStyle="bold" />
-
-            <!-- Location Information -->
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
-                android:gravity="center"
-                android:text="Select the hazard location, not a private home or personal location."
-                android:textColor="#A7C4B8"
-                android:textSize="12sp" />
-
-        </LinearLayout>
-
-        <!-- Submit Button -->
-
-        <androidx.appcompat.widget.AppCompatButton
-            android:id="@+id/btnSubmitReport"
-            android:layout_width="match_parent"
-            android:layout_height="56dp"
-            android:layout_marginTop="24dp"
-            android:background="@drawable/bg_button"
-            android:backgroundTint="@null"
-            android:text="Submit Report"
-            android:textAllCaps="false"
-            android:textColor="#08271D"
-            android:textSize="16sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:gravity="center"
-            android:text="New reports are pending verification."
-            android:textColor="#A7C4B8"
-            android:textSize="12sp" />
-
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_gradient" android:fitsSystemWindows="true" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+    <!-- Back Button -->
+    <TextView android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center_vertical" android:text="← Back" android:textColor="#A7F3D0" android:textSize="16sp" android:fontFamily="sans-serif" />
+    <!-- Page Title -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add Safety Report" android:textColor="#F8FAFC" android:textSize="32sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Help us keep our community safe." android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+    <!-- Report Information -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:background="@drawable/bg_glass" android:orientation="vertical" android:padding="20dp" android:elevation="2dp">
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Report Information" android:textColor="#A7F3D0" android:textSize="20sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <!-- Report Name -->
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Report Name" android:textColor="#F8FAFC" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <EditText android:id="@+id/etReportName" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input" android:hint="e.g. Main Gate Pothole" android:inputType="textCapSentences" android:maxLength="60" android:paddingStart="16dp" android:paddingEnd="16dp" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" />
+      <!-- Category -->
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Category" android:textColor="#F8FAFC" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <TextView android:id="@+id/btnCategory" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp" android:clickable="true" android:focusable="true" android:text="Select category ▼" android:textColor="#F8FAFC" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <!-- Description -->
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Description" android:textColor="#F8FAFC" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <EditText android:id="@+id/etDescription" android:layout_width="match_parent" android:layout_height="120dp" android:layout_marginTop="8dp" android:background="@drawable/bg_input" android:gravity="top|start" android:padding="14dp" android:hint="Describe the safety issue..." android:inputType="textMultiLine|textCapSentences" android:maxLength="160" android:textColor="#F8FAFC" android:textColorHint="#A3B8AE" android:textSize="14sp" android:fontFamily="sans-serif" android:minHeight="52dp" android:paddingStart="16dp" android:paddingEnd="16dp" />
+      <!-- Character Counter -->
+      <TextView android:id="@+id/txtCharacterCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="end" android:text="0 / 160" android:textColor="#B5C9C2" android:textSize="12sp" android:fontFamily="sans-serif" />
     </LinearLayout>
-
+    <!-- Report Location -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/bg_glass" android:orientation="vertical" android:padding="20dp" android:elevation="2dp">
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Report Location" android:textColor="#A7F3D0" android:textSize="20sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" />
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Choose the location of the safety issue." android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <!-- Selected Coordinates -->
+      <TextView android:id="@+id/txtLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="110dp" android:layout_marginTop="16dp" android:background="@drawable/bg_input" android:gravity="center" android:padding="16dp" android:lineSpacingExtra="5dp" android:text="No location selected" android:textColor="#B5C9C2" android:textSize="14sp" android:fontFamily="sans-serif" />
+      <!-- Current GPS Location -->
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnUseLocation" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:background="@drawable/bg_button" android:backgroundTint="@null" android:text="Use Current Location" android:textAllCaps="false" android:textColor="#08271D" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" android:drawableStart="@drawable/ic_sm_location" android:drawablePadding="8dp" android:paddingStart="16dp" android:paddingEnd="16dp" />
+      <!-- Map Location Picker -->
+      <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnMovePin" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_glass" android:backgroundTint="@null" android:text="Select Location on Map" android:textAllCaps="false" android:textColor="#A7F3D0" android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" android:elevation="2dp" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+      <!-- Location Information -->
+      <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center" android:text="Select the hazard location, not a private home or personal location." android:textColor="#B5C9C2" android:textSize="12sp" android:fontFamily="sans-serif" />
+    </LinearLayout>
+    <!-- Submit Button -->
+    <androidx.appcompat.widget.AppCompatButton android:id="@+id/btnSubmitReport" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:background="@drawable/bg_button" android:backgroundTint="@null" android:text="Submit Report" android:textAllCaps="false" android:textColor="#08271D" android:textSize="16sp" android:textStyle="bold" android:fontFamily="sans-serif-medium" android:stateListAnimator="@animator/sm_press" android:minHeight="48dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center" android:text="New reports are pending verification." android:textColor="#B5C9C2" android:textSize="12sp" android:fontFamily="sans-serif" />
+  </LinearLayout>
 </ScrollView>
